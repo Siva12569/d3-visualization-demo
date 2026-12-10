@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+coverage
+
+# npm is the project package manager (package-lock.json); avoid a second, diverging lockfile
+pnpm-lock.yaml
+yarn.lock
